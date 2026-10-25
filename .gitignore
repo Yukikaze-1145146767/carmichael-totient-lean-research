@@ -1,0 +1,8 @@
+.lake/
+.tools/
+.publication/
+research/downloads/
+*.log
+.env
+.env.*
+!.env.example
