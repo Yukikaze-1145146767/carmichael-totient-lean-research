@@ -1,0 +1,28 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+      - name: Build default target
+        run: lake build
+      - name: Verify standalone entry point
+        run: lake lean Main.lean
+      - name: Build modules outside the default target
+        run: |
+          lake build \
+            CTC.CollectiveDescent \
+            CTC.ExceptionalPrime \
+            CTC.FermatDescent \
+            CTC.MinimalCounterexample \
+            CTC.PrimeDescent \
+            CTC.PrimeExchange \
+            CTC.SupportRigidity
