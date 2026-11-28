@@ -7,3 +7,8 @@ import CTC.ReplacementDescent
 import CTC.LinearPrimeFiber
 import CTC.PredecessorLift
 import CTC.MultiplicativeLift
+import CTC.CofactorTransfer
+import CTC.ThreePreimages
+import CTC.NearbyTotientMate
+import CTC.ThreePrimeCover
+import CTC.ExactSquare127

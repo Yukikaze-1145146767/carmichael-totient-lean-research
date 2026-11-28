@@ -1,6 +1,6 @@
 name = "ctc"
 version = "0.1.0"
-defaultTargets = ["CTC"]
+defaultTargets = ["CTC", "TopBlockSearch"]
 
 [[require]]
 name = "mathlib"
@@ -9,3 +9,10 @@ rev = "v4.34.0"
 
 [[lean_lib]]
 name = "CTC"
+
+[[lean_lib]]
+name = "TopBlockSearch"
+
+[[lean_lib]]
+name = "Solitary"
+globs = ["Solitary.*"]
